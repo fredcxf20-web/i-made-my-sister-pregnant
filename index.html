@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamster House Escape 3D</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="game-layout">
+    <section class="panel">
+      <h1>Hamster House Escape 3D</h1>
+      <p>
+        You are Nibbles, a tiny hamster loose in a giant house. Sneak between furniture,
+        grab every snack crumb, and stay away from hazards.
+      </p>
+      <ul class="controls">
+        <li><strong>Move:</strong> Arrow keys / WASD</li>
+        <li><strong>Camera:</strong> Follows from above and behind</li>
+        <li><strong>Goal:</strong> Collect all 5 crumbs before danger gets you</li>
+      </ul>
+      <div class="stats">
+        <span id="snacks">Snacks: 0 / 5</span>
+        <span id="status">Status: Sneaking...</span>
+      </div>
+      <button id="restart">Restart Escape</button>
+    </section>
+
+    <section class="canvas-wrap">
+      <div id="game" aria-label="3D hamster game map"></div>
+    </section>
+  </main>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>
